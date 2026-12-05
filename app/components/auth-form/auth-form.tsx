@@ -13,11 +13,12 @@ export default function AuthForm({ type }: { type: 'sign-in' | 'sign-up' }) {
   return (
     <Box className="flex flex-col items-center w-dvh h-dvh md:w-105 md:h-auto p-6 border border-gray-400 rounded-2xl shadow-lg gap-5 *:w-full">
       <Image
+        loading="eager"
         src="/two-box-logo-color.svg"
         alt="logo"
         width={64}
         height={64}
-        className="w-16 h-16"
+        className="logo"
       />
 
       <Typography className="text-primary text-center text-4xl font-bold">

@@ -4,3 +4,8 @@
 @theme {
   --color-primary: #2563eb;
 }
+
+.logo {
+  width: 64px;
+  height: 64px;
+}
