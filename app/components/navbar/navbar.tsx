@@ -9,7 +9,7 @@ export default function Navbar() {
   const [isDrawerOpen, setIsDrawerOpen] = useState(false);
   return (
     <div className="w-full h-10 bg-primary text-white">
-      <AppBar>
+      <AppBar className="bg-primary">
         <Toolbar variant="regular" className="w-screen flex items-center">
           <Image
             src={'/two-box-logo.svg'}
