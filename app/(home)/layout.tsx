@@ -27,7 +27,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
     >
       <body className="min-h-full flex flex-col p-0">
         <AppRouterCacheProvider options={{ enableCssLayer: true }}>
-          {/* <Navbar /> */}
+          <Navbar />
           {children}
         </AppRouterCacheProvider>
       </body>
