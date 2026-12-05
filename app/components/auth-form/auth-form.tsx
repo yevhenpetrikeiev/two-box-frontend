@@ -11,7 +11,7 @@ import React from 'react';
 
 export default function AuthForm({ type }: { type: 'sign-in' | 'sign-up' }) {
   return (
-    <Box className="flex flex-col items-center w-105 p-6 border border-gray-400 rounded-2xl shadow-lg  gap-5 *:w-full">
+    <Box className="flex flex-col items-center w-dvh h-dvh md:w-105 md:h-auto p-6 border border-gray-400 rounded-2xl shadow-lg  gap-5 *:w-full">
       <Image
         src={'/two-box-logo-color.svg'}
         alt="logo"
@@ -39,7 +39,7 @@ export default function AuthForm({ type }: { type: 'sign-in' | 'sign-up' }) {
         <Input id="password-input" />
       </FormControl>
 
-      <Button title="Submit" className="text-white bg-primary">
+      <Button title="Submit" className="mt-auto text-white bg-primary">
         {type === 'sign-in' ? 'Sign In' : 'Sign Up'}
       </Button>
     </Box>
