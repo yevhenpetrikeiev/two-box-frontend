@@ -16,8 +16,8 @@ export default function AuthForm({ type }: { type: 'sign-in' | 'sign-up' }) {
         loading="eager"
         src="/two-box-logo-color.svg"
         alt="logo"
-        width={24}
-        height={24}
+        width={64}
+        height={64}
         className="logo"
       />
 
