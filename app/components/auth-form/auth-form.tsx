@@ -9,7 +9,7 @@ import {
 import Image from 'next/image';
 import React from 'react';
 
-export default function AuthForm() {
+export default function AuthForm({ type }: { type: 'sign-in' | 'sign-up' }) {
   return (
     <Box className="flex flex-col items-center w-105 p-6 border border-gray-400 rounded-2xl shadow-lg  gap-5 *:w-full">
       <Image
@@ -22,10 +22,12 @@ export default function AuthForm() {
       <Typography className="text-primary text-center text-4xl font-bold">
         Two Box
       </Typography>
-      <FormControl>
-        <InputLabel htmlFor="name-input">Name</InputLabel>
-        <Input id="name-input" />
-      </FormControl>
+      {type === 'sign-up' && (
+        <FormControl>
+          <InputLabel htmlFor="name-input">Name</InputLabel>
+          <Input id="name-input" />
+        </FormControl>
+      )}
 
       <FormControl>
         <InputLabel htmlFor="email-input">Email</InputLabel>
@@ -38,7 +40,7 @@ export default function AuthForm() {
       </FormControl>
 
       <Button title="Submit" className="text-white bg-primary">
-        Submit
+        {type === 'sign-in' ? 'Sign In' : 'Sign Up'}
       </Button>
     </Box>
   );
