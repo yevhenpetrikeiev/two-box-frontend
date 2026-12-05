@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
-import './globals.css';
-import Navbar from './components/navbar/navbar';
+import '../globals.css';
+import Navbar from '../components/navbar/navbar';
 import { AppRouterCacheProvider } from '@mui/material-nextjs/v13-appRouter';
 
 const geistSans = Geist({
@@ -27,7 +27,6 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
     >
       <body className="min-h-full flex flex-col p-0">
         <AppRouterCacheProvider options={{ enableCssLayer: true }}>
-          {/* <Navbar /> */}
           {children}
         </AppRouterCacheProvider>
       </body>
