@@ -1,0 +1,70 @@
+{
+  "1": {
+    "id": "1",
+    "title": "Macbook Pro 16-inch",
+    "description": "MacBook Pro 16-inch with M1 chip, 16GB RAM, 512GB SSD, and a beautiful Retina display. Perfect for developers, designers, and anyone who needs a powerful laptop.",
+    "imageUrl": "/macbook.jpg",
+    "price": 2000,
+    "seller": {
+      "id": "seller-1",
+      "name": "AppleTech Store",
+      "pfpUrl": "/avatar.jpg",
+      "rating": 4.8
+    },
+    "specs": [
+      { "label": "Brand", "value": "Apple" },
+      { "label": "Model", "value": "MacBook Pro 16-inch" },
+      { "label": "Processor", "value": "Apple M1 Pro" },
+      { "label": "Memory", "value": "16GB Unified Memory" },
+      { "label": "Storage", "value": "512GB SSD" },
+      { "label": "Display", "value": "16.2-inch Retina Display" },
+      { "label": "Graphics", "value": "Integrated Apple GPU" },
+      { "label": "Operating System", "value": "macOS" },
+      { "label": "Color", "value": "Space Gray" },
+      { "label": "Condition", "value": "Used - Excellent" }
+    ],
+    "condition": "Used - Excellent",
+    "category": "Laptops",
+    "stock": 3,
+    "location": "Bucharest, Romania",
+    "createdAt": "2026-11-20",
+    "reviews": {
+      "average": 4.8,
+      "count": 24
+    }
+  },
+  "2": {
+    "id": "2",
+    "title": "Dell XPS 15",
+    "description": "Dell XPS 15 with Intel Core i7 13th Gen processor, 32GB RAM, 1TB SSD, and a stunning 15.6-inch OLED display. A powerful laptop for developers, designers, video editors, and professionals.",
+    "imageUrl": "/dell.jpg",
+    "price": 1650,
+    "seller": {
+      "id": "seller-2",
+      "name": "TechZone Store",
+      "pfpUrl": "/avatar2.jpg",
+      "rating": 4.6
+    },
+    "specs": [
+      { "label": "Brand", "value": "Dell" },
+      { "label": "Model", "value": "XPS 15 9530" },
+      { "label": "Processor", "value": "Intel Core i7-13700H" },
+      { "label": "Memory", "value": "32GB DDR5 RAM" },
+      { "label": "Storage", "value": "1TB NVMe SSD" },
+      { "label": "Display", "value": "15.6-inch 3.5K OLED Display" },
+      { "label": "Graphics", "value": "NVIDIA GeForce RTX 4050 6GB" },
+      { "label": "Operating System", "value": "Windows 11 Pro" },
+      { "label": "Color", "value": "Platinum Silver" },
+      { "label": "Condition", "value": "Used - Very Good" }
+    ],
+    "condition": "Used - Very Good",
+    "category": "Laptops",
+    "stock": 2,
+    "location": "Bucharest, Romania",
+    "createdAt": "2026-11-25",
+    "reviews": {
+      "average": 4.6,
+      "count": 18
+    }
+  }
+}
