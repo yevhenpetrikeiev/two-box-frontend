@@ -3,6 +3,7 @@ import {
   Avatar,
   Box,
   Button,
+  CircularProgress,
   Container,
   Rating,
   Typography,
@@ -11,10 +12,11 @@ import Image from 'next/image';
 import React, { Suspense } from 'react';
 import type { Product } from './product-page.type';
 import productsData from '../product.mock.json';
+import FallbackLoader from '@/app/components/fallback-loader/fallback-loader';
 
 export default function Page({ params }: { params: Promise<{ id: string }> }) {
   return (
-    <Suspense fallback={<p>Loading product...</p>}>
+    <Suspense fallback={<FallbackLoader />}>
       <ProductPage params={params} />
     </Suspense>
   );
