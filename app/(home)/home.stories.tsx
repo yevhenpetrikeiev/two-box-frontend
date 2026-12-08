@@ -5,8 +5,12 @@ import RootLayout from './layout';
 const meta: Meta = {
   title: 'Pages/HomeLayout',
   component: Home,
+
   parameters: {
     layout: 'fullscreen',
+    nextjs: {
+      appDirectory: true,
+    },
   },
 } satisfies Meta<typeof Home>;
 

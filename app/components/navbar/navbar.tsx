@@ -1,5 +1,5 @@
 'use client';
-import { AppBar, Drawer, IconButton, Toolbar } from '@mui/material';
+import { AppBar, Box, Drawer, IconButton, Toolbar } from '@mui/material';
 import { Menu } from 'lucide-react';
 import { useState } from 'react';
 import NavbarList from './navbar-list';
@@ -8,8 +8,8 @@ import Image from 'next/image';
 export default function Navbar() {
   const [isDrawerOpen, setIsDrawerOpen] = useState(false);
   return (
-    <div className="w-full h-10 bg-primary text-white">
-      <AppBar>
+    <Box className="w-full h-10 text-white mb-4">
+      <AppBar className="bg-primary">
         <Toolbar variant="regular" className="w-screen flex items-center">
           <Image
             src={'/two-box-logo.svg'}
@@ -35,6 +35,6 @@ export default function Navbar() {
       >
         <NavbarList screen open={setIsDrawerOpen} />
       </Drawer>
-    </div>
+    </Box>
   );
 }
